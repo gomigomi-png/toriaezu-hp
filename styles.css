@@ -1077,11 +1077,14 @@ body.is-nav-lock {
 }
 
 .book__audience li {
-  padding: 0.85rem 0 0.85rem 1.1rem;
+  display: flex;
+  align-items: flex-start;
+  gap: 0.6rem;
+  padding: 0.42rem 0;
   border-bottom: 1px solid var(--line);
   color: var(--ink);
   letter-spacing: 0.04em;
-  position: relative;
+  line-height: 1.6;
 }
 
 .book__audience li:first-child {
@@ -1090,11 +1093,10 @@ body.is-nav-lock {
 
 .book__audience li::before {
   content: "";
-  position: absolute;
-  left: 0;
-  top: 1.15rem;
-  width: 0.4rem;
-  height: 0.4rem;
+  flex: 0 0 0.38rem;
+  width: 0.38rem;
+  height: 0.38rem;
+  margin-top: calc((1.6em - 0.38rem) / 2);
   border-radius: 50%;
   background: var(--accent);
 }
