@@ -1246,6 +1246,22 @@ body.is-nav-lock {
   margin: 1.15rem 0 0;
 }
 
+.works__more-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  text-decoration: none;
+}
+
+.works__more-logo {
+  width: auto;
+  height: 1.05rem;
+}
+
+.works__more-link span {
+  text-decoration: none;
+}
+
 @keyframes cover-in {
   from {
     opacity: 0;
