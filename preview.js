@@ -72,3 +72,27 @@ if (navToggle && header && nav) {
     }
   });
 }
+
+function revealHashedReport() {
+  const id = decodeURIComponent(location.hash.replace(/^#/, ""));
+  if (!id) return;
+
+  const target = document.getElementById(id);
+  if (!target) return;
+
+  const report = target.classList.contains("report")
+    ? target
+    : target.closest(".report");
+  if (!report) return;
+
+  const details = report.querySelector("details");
+  if (details) details.open = true;
+
+  const headerOffset =
+    parseFloat(getComputedStyle(document.documentElement).scrollPaddingTop) || 0;
+  const top = report.getBoundingClientRect().top + window.scrollY - headerOffset;
+  window.scrollTo(0, top);
+}
+
+window.addEventListener("hashchange", revealHashedReport);
+revealHashedReport();
