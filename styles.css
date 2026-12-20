@@ -623,7 +623,8 @@ body.is-nav-lock {
   gap: 0.45rem;
 }
 
-.updates__list a {
+.updates__list > li > a,
+.updates__item--external {
   display: flex;
   flex-wrap: wrap;
   align-items: baseline;
@@ -632,7 +633,7 @@ body.is-nav-lock {
   color: var(--ink);
 }
 
-.updates__list a:hover .updates__title {
+.updates__list > li > a:hover .updates__title {
   color: var(--accent);
 }
 
@@ -659,21 +660,52 @@ body.is-nav-lock {
 }
 
 .updates__note {
-  margin: 0 0 0.55rem;
   font-size: 0.92rem;
   letter-spacing: 0.04em;
   line-height: 1.55;
-}
-
-.updates__note a {
   color: #2a5643;
   font-weight: 600;
+  text-decoration: underline;
   text-decoration-thickness: 1px;
   text-underline-offset: 0.22em;
 }
 
-.updates__note a:hover {
-  color: var(--brand);
+.updates__external {
+  display: grid;
+  gap: 0.35rem;
+  min-width: 0;
+  justify-items: start;
+}
+
+.updates__logo-row {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem 0.7rem;
+}
+
+.updates__logo-link {
+  display: inline-flex;
+  align-items: center;
+  line-height: 0;
+  text-decoration: none;
+}
+
+.updates__logo {
+  width: auto;
+  height: 1.35rem;
+}
+
+.updates__logo-caption {
+  font-size: 0.82rem;
+  letter-spacing: 0.04em;
+  line-height: 1.55;
+  color: var(--ink-muted);
+  text-decoration: none;
+}
+
+.updates__logo-link:hover .updates__logo {
+  opacity: 0.82;
 }
 
 @media (max-width: 640px) {
@@ -804,8 +836,43 @@ body.is-nav-lock {
   margin: 0;
   display: flex;
   flex-wrap: wrap;
-  gap: 0.65rem 1.35rem;
-  align-items: baseline;
+  gap: 0.85rem 1.25rem;
+  align-items: center;
+}
+
+.profile__mark-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.25rem;
+  padding: 0.2rem 0.1rem;
+  line-height: 0;
+  text-decoration: none;
+}
+
+.profile__mark-link:focus-visible {
+  outline-offset: 4px;
+  border-radius: 2px;
+}
+
+.profile__mark {
+  width: auto;
+  display: block;
+}
+
+.profile__mark--ameba {
+  height: 1.55rem;
+}
+
+.profile__mark--researchmap {
+  height: 1.15rem;
+}
+
+.profile__mark--x {
+  height: 1.15rem;
+}
+
+.profile__mark-link:hover .profile__mark {
+  opacity: 0.78;
 }
 
 .profile__link-pending {
