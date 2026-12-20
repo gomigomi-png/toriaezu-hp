@@ -60,6 +60,33 @@ a {
   border-radius: 2px;
 }
 
+.skip-link {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 50;
+  padding: 0.75rem 1rem;
+  background: var(--bg-elevated);
+  color: var(--ink);
+  border-bottom: 1px solid var(--line);
+  text-align: center;
+  text-decoration: none;
+  font-size: 0.9rem;
+  letter-spacing: 0.04em;
+  transform: translateY(-110%);
+}
+
+.skip-link:focus,
+.skip-link:focus-visible {
+  transform: none;
+  outline-offset: -3px;
+}
+
+#main:focus {
+  outline: none;
+}
+
 h1,
 h2 {
   font-family: var(--font-display);
