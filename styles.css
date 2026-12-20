@@ -583,6 +583,10 @@ body.is-nav-lock {
   white-space: nowrap;
 }
 
+.updates__body {
+  min-width: 0;
+}
+
 .updates__list {
   list-style: none;
   margin: 0;
@@ -624,6 +628,24 @@ body.is-nav-lock {
   letter-spacing: 0.04em;
   line-height: 1.55;
   transition: color 0.2s ease;
+}
+
+.updates__note {
+  margin: 0 0 0.55rem;
+  font-size: 0.92rem;
+  letter-spacing: 0.04em;
+  line-height: 1.55;
+}
+
+.updates__note a {
+  color: #2a5643;
+  font-weight: 600;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.22em;
+}
+
+.updates__note a:hover {
+  color: var(--brand);
 }
 
 @media (max-width: 640px) {
@@ -1422,6 +1444,15 @@ body.is-nav-lock {
 
 .party__report-text {
   margin: 0 0 1.15rem;
+  color: var(--ink-muted);
+  font-size: 0.95rem;
+  line-height: 1.8;
+  max-width: 40em;
+}
+
+.party__voices {
+  margin: 0 0 1.25rem;
+  padding-left: 1.2em;
   color: var(--ink-muted);
   font-size: 0.95rem;
   line-height: 1.8;
